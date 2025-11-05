@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+}
+:root{
+    --primary:#007bff;
+    --bg:#f7f9fb;
+    --card:#ffffff;
+}
+
+*{box-sizing:border-box}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:var(--bg);
+    margin:0;
+    color:#222;
+}
+
+.container{
+    width:min(1000px,94%);
+    margin:0 auto;
+    padding:20px 0 60px;
+}
+
+.hero{
+    background: linear-gradient(135deg, #6fb1fc 0%, #4364f7 100%);
+    color:white;
+    padding:40px 0;
+    text-align:center;
+}
+
+.hero h1{margin:0;font-size:2.2rem}
+.hero .tagline{opacity:0.95}
+
+.primary{
+    margin-top:18px;
+    padding:10px 18px;
+    font-size:16px;
+    background:var(--primary);
+    color:#fff;border:0;border-radius:6px;cursor:pointer
+}
+
+section{background:transparent;margin:28px 0;padding:12px;border-radius:8px}
+
+#places .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.place{background:var(--card);padding:12px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.06);text-align:left}
+.place img{width:100%;height:150px;object-fit:cover;border-radius:6px;cursor:pointer}
+.place h3{margin:10px 0 6px}
+.place p{margin:0 0 10px;color:#444}
+.place .locate{padding:8px 10px;background:#0b79d0;color:#fff;border:0;border-radius:5px;cursor:pointer}
+
+.gallery{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.gallery img{width:200px;height:130px;object-fit:cover;border-radius:6px;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,0.08)}
+
+.map-wrapper{height:400px;max-width:100%;background:#eaeaea;border-radius:8px;overflow:hidden}
+.map-wrapper iframe{width:100%;height:100%;border:0}
+
+/* modal */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:60}
+.modal[aria-hidden="false"]{display:flex}
+.modal-content{background:var(--card);padding:12px;border-radius:8px;max-width:90%;max-height:90%;overflow:auto;text-align:center}
+.modal-content img{max-width:100%;height:auto;border-radius:6px}
+.modal-close{position:absolute;right:18px;top:18px;background:transparent;border:0;color:#333;font-size:26px;cursor:pointer}
+
+@media (max-width:600px){
+    .hero h1{font-size:1.5rem}
+    .place img{height:120px}
+}

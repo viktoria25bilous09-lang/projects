@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Website</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <h1>Discover Scenic Town</h1>
+            <p class="tagline">A tiny tourist guide to interesting places, photos and a map.</p>
+            <button id="welcomeButton" class="primary">Click for Welcome</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="intro">
+            <h2>About</h2>
+            <p>Welcome to Scenic Town — a compact guide to three must-see places. Click any photo to enlarge it, and use the map to locate each place.</p>
+        </section>
+
+        <section id="places">
+            <h2>Interesting Places</h2>
+            <div class="grid">
+                <article class="place">
+                    <img src="https://images.unsplash.com/photo-1505765051891-5b9f8f7b3e6f?auto=format&fit=crop&w=800&q=60" alt="Old Town Square" data-lat="48.8566" data-lon="2.3522">
+                    <h3>Old Town Square</h3>
+                    <p>Historic square with cafes, street performers and colorful buildings.</p>
+                    <button class="locate" data-lat="48.8566" data-lon="2.3522">Show on map</button>
+                </article>
+
+                <article class="place">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="Lakeside Park" data-lat="47.397742" data-lon="8.545594">
+                    <h3>Lakeside Park</h3>
+                    <p>A peaceful park with walking trails and beautiful lake views.</p>
+                    <button class="locate" data-lat="47.397742" data-lon="8.545594">Show on map</button>
+                </article>
+
+                <article class="place">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="Cliff Viewpoint" data-lat="51.5074" data-lon="-0.1278">
+                    <h3>Cliff Viewpoint</h3>
+                    <p>High cliffs offering sweeping panoramas at sunset.</p>
+                    <button class="locate" data-lat="51.5074" data-lon="-0.1278">Show on map</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2>Photo Gallery</h2>
+            <div class="gallery">
+                <!-- reuse the same images as above for simplicity -->
+                <img src="https://images.unsplash.com/photo-1505765051891-5b9f8f7b3e6f?auto=format&fit=crop&w=400&q=60" alt="Old Town Square">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=400&q=60" alt="Lakeside Park">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=400&q=60" alt="Cliff Viewpoint">
+            </div>
+        </section>
+
+        <section id="map-section">
+            <h2>Map</h2>
+            <div class="map-wrapper">
+                <iframe id="mapFrame" title="Map" src="https://www.google.com/maps?q=48.8566,2.3522&z=12&output=embed" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- image modal -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button id="modalClose" class="modal-close">×</button>
+            <img id="modalImg" src="" alt="">
+            <p id="modalCaption"></p>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
